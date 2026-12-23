@@ -67,14 +67,14 @@ The following indicators were calculated:
 
 ## 7. Key Findings
 
-- Le mielleur CTR est de 3.00 chez la compagne "Darija Courses"
-- Le CPL le plus faible est de 2.42 chez la compagne "Darija Couses"
-- Le meilleur taux de conversion est de 36.67 chez la compagne Darija Courses
-- Le meilleur ROAS est de 45.52 chez la compagne Darija Courses
+- Le meilleur CTR est de 3.00 chez la campagne "Darija Courses"
+- Le CPL le plus faible est de 2.42 chez la campagne "Darija Couses"
+- Le meilleur taux de conversion est de 36.67 chez la campagne Darija Courses
+- Le meilleur ROAS est de 45.52 chez la campagne Darija Courses
 
 ## 8. Marketing Recommendations
 
-- Les compagnes "Argan Care" et "Riad Booking" ont un ROAS faible, ainsi que le taux de conversion et le CTR, ce que signifie que la publication ou l'offre n'attire pas beaucoup de personne ou attire une qualite de prospect qui non interesses.
+- Les campagnes "Argan Care" et "Riad Booking" ont un ROAS faible, ainsi que le taux de conversion et le CTR, cela peut etre explique par: une publication ou un offre qui n'attire pas beaucoup de personne ou attire une mauvaise qualite de prospects, un problème après le clic : offre, page de réservation ou processus de réservation..
 
 ## 9. Project Structure
 
