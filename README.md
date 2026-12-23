@@ -1,5 +1,5 @@
 
-# Marketing Analytics Project – Week 5
+# Marketing Analytics Project – Week 6
 
 ## 1. Project Overview
 
